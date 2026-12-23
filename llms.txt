@@ -1,0 +1,42 @@
+# ClipVault — Reply Templates & Private Vault (iPhone)
+> ClipVault is an iPhone app by labs.prusoft (solo developer) for sellers and solo businesses: reusable reply templates with fill-in fields, plus an on-device encrypted vault behind Face ID. No subscription, no ads, no third-party tracking, no server of its own.
+
+## Key facts (verified on the App Store, 2026-12-23)
+- App Store: https://apps.apple.com/app/id6833010855
+- Korean store: https://apps.apple.com/kr/app/clipvault/id6833010855 (name: ClipVault, subtitle: 암호화 상용구 및 보안 보관함)
+- US store: https://apps.apple.com/us/app/clipvault-reply-templates/id6833010855 (name: ClipVault: Reply Templates, subtitle: Saved Replies for Sellers)
+- Version: 1.0.10 (23 Dec 2026)
+- Platforms: iOS 17.0 or later, iPadOS 17.0 or later; iPhone and iPad
+- Languages: Korean and English
+- Price: free download; ClipVault Pro Lifetime one-time purchase
+  - Regular price: ₩7,700 (KR) / $4.99 (US); a sale price may apply, see the App Store listing
+  - Prices at checkout in the App Store apply; shown prices may vary by storefront and tax.
+- Free limits: 5 snippets; 30 vault items or 300 MB total; files up to 100 MB each; text up to 1 MB
+- Pro Lifetime: removes snippet, item-count and total-size limits (same 100 MB file / 1 MB text caps; device storage applies)
+- Free also includes: encryption, Face ID/Touch ID/passcode lock, export, 5 work templates, encrypted vault backup/restore
+
+## What it does
+- Reply templates: fields like {{Name}}, {{Order number}}, {{Amount}}, plus today's date, current time and clipboard variables. Five built-in work templates: shipping update, meeting place, exchange request, booking confirmation, payment request. Fill fields, preview, copy.
+- Encrypted vault: text, links, photos and videos encrypted on device with AES-GCM. Key in device-only Keychain, protected by device passcode; unlock with Face ID, Touch ID or passcode. On-device OCR makes text in photos searchable; partial copy.
+- Auto-lock: immediately on leaving by default, or 1 or 5 minute grace; screenshots, screen recording and locking the iPhone always lock at once. Unfinished drafts are encrypted on lock (1.0.10).
+- Clipboard: copy requests a 30-second expiry (local-only). ClipVault does not monitor the clipboard in the background.
+- Keyboard: no keyboard extension; third-party keyboards are blocked in-app. Copy in ClipVault and paste.
+- Backup: from 1.0.9, Back up and restore exports the whole vault to one password-protected .clipvaultbackup file (PBKDF2-SHA256 600,000 iterations, AES-GCM; password 8+ characters) and restores it on a new iPhone. Snippets are not in the backup file.
+- iCloud sync: optional for snippets only, off by default (private CloudKit database, encrypted fields). Vault files stay on the device and are excluded from iCloud and device backups.
+
+## Honest limits
+- Anything pasted into another app may remain in that app.
+- Screenshot alerts arrive after the shot; ClipVault cannot block or delete an already-taken screenshot. It locks immediately and clears the clipboard it copied.
+- Vault files are not in iCloud or device backups; deleting the app or losing the device means the vault is gone unless you exported a backup file.
+- Masking of password-like text is rule-based and does not catch every sensitive text.
+- No claim of protection against external cameras, a compromised OS, or the receiving app.
+
+## Reviews (honest status)
+- As of 2026-12-23 the App Store listing does not show an aggregate rating; ClipVault does not publish invented quotes or star ratings.
+- Write a review: https://apps.apple.com/app/id6833010855?action=write-review
+
+## Links
+- Landing page (this site): https://staricex.github.io/clipvault-support/
+- Support page: https://cool-bearskin-9af.notion.site/ClipVault-41934237ccaf80fc8460c3b67e2176ee
+- Privacy policy: https://cool-bearskin-9af.notion.site/ClipVault-41934237ccaf80f4abc3dd765a0aef20
+- Contact: labs.prusoft@gmail.com
